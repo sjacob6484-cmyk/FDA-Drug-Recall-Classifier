@@ -1,0 +1,9 @@
+outputs/
+recalls.json
+__pycache__/
+.venv/
+
+.pytest_cache/
+
+.DS_Store
+.Rhistory
