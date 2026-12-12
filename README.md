@@ -9,4 +9,4 @@ Run `python train.py --baseline-only` for baseline or `python train.py` for all 
 4. Run `streamlit run app.py` to launch the demo. Enter a quality issue and product description.
 5. Optional smoke test: `pip install pytest` then `python -m pytest -q`.
 
-The provided smoke test uses synthetic records only; it does not establish real-world model performance. Review the raw snapshot before sharing it. The EDA notebook is unexecuted; original Phase 3 counts are documented in the report.
+The provided smoke test uses synthetic records only. Review the snapshot. The EDA notebook is unexecuted; original Phase 3 counts are documented in the report.
