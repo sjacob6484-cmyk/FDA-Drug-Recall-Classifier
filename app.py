@@ -1,7 +1,7 @@
 import streamlit as st
 from transformers import pipeline
 st.title('Drug quality pre-screening')
-st.warning('Research prototype only. Not an official FDA classification or a substitute for professional review. Do not delay reporting or escalation.')
+st.warning('Research prototype only. Not an official FDA classification or a substitute for professional review.')
 @st.cache_resource
 def load():return pipeline('text-classification',model='outputs/model',tokenizer='outputs/model')
 reason=st.text_area('Describe the quality issue'); product=st.text_input('Product description')
